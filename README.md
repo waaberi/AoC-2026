@@ -1,21 +1,3 @@
-# Aoctwentysix
+# Advent of Code 2026 Solutions
 
-**TODO: Add description**
-
-## Installation
-
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `aoctwentysix` to your list of dependencies in `mix.exs`:
-
-```elixir
-def deps do
-  [
-    {:aoctwentysix, "~> 0.1.0"}
-  ]
-end
-```
-
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/aoctwentysix>.
-
+These are my solutions for the Advent of Code 2026 programming puzzles, implemented in Elixir. I use the [AOC](https://hex.pm/packages/aoc) library to deal with the AoC side of things. If you want to see my code from last year (though I heavily advise against it, as however bad this repo's code is, you can expect 10x worse), you can find it [here](https://github.com/waaberi/AoC2025).
